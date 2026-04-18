@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(npm run lint)",
+      "Bash(npm run dev)",
+      "Bash(npm install:*)",
+      "mcp__web-search-prime__web_search_prime",
+      "WebSearch",
+      "mcp__web-reader__webReader",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(curl:*)",
+      "mcp__zread__search_doc",
+      "mcp__zread__get_repo_structure",
+      "Bash(python -m py_compile agri_ai.py)",
+      "Bash(ls:*)",
+      "Bash(python test_vision.py)",
+      "Bash(python list_models.py)",
+      "Bash(python test_vision_cmd.py)"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+# Dependencies
+node_modules
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Build output
+dist
+build
+
+# Environment files (never commit these)
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# Git
+.git
+.gitignore
+
+# Documentation
+README.md
+*.md
+
+# Tests
+test
+*.test.js
+*.spec.ts
+
+# Python (for CLI app)
+__pycache__
+*.pyc
+venv
+env
+
+# Misc
+.DS_Store
+*.log
